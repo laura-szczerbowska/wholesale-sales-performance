@@ -2,7 +2,7 @@
   <strong>English</strong> | <a href="./README.pl.md">Polski</a>
 </div>
 
-# Sales & Customer Performance Dashboard – Wholesale Distributor (Power BI)
+# Sales & Customer Performance Dashboard - Wholesale Distributor (Power BI)
 
 **Project focus:** Data cleaning, star schema and DAX time intelligence, margin analysis by category and branch, customer concentration risk (Top 10 = 57% of revenue)
 
