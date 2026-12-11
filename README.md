@@ -114,6 +114,19 @@ YoY Change % = DIVIDE([Revenue] - [Revenue LY], [Revenue LY])
 Invoice Count = CALCULATE(DISTINCTCOUNT(Sales[Document No]), Sales[Document Type] = "FV")
 
 Correction Value = ABS(CALCULATE([Revenue], Sales[Document Type] = "KOR"))
+
+Revenue YTD = TOTALYTD([Revenue], Calendar[Date])
+
+Top 10 Revenue =
+CALCULATE([Revenue], TOPN(10, ALL(Customers[Customer Name]), [Revenue], DESC))
+
+Top 10 Share % = DIVIDE([Top 10 Revenue], [Revenue])
+
+Avg Invoice Value =
+DIVIDE(CALCULATE([Revenue], Sales[Document Type] = "FV"), [Invoice Count])
+
+Correction Share % =
+DIVIDE([Correction Value], CALCULATE([Revenue], Sales[Document Type] = "FV"))
 ```
 
 <br>
