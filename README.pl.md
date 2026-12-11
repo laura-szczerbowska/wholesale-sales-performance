@@ -4,6 +4,8 @@
 
 # Dashboard sprzedaży i klientów – hurtownia (Power BI)
 
+**Najważniejsze w projekcie:** czyszczenie danych, model gwiazdy i funkcje czasowe DAX, analiza marży według kategorii i oddziałów, ryzyko koncentracji klientów (Top 10 = 57% przychodu).
+
 > **Uwaga dotycząca danych:** Wszystkie dane w tym projekcie są syntetyczne. Odwzorowują eksport sprzedaży z systemu ERP hurtowni budowlano-ogrodowej (faktury, korekty i typowe błędy w danych) i zostały przygotowane wyłącznie na potrzeby portfolio.
 
 <br>
