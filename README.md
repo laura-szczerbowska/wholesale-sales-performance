@@ -4,7 +4,7 @@
 
 # Sales & Customer Performance Dashboard – Wholesale Distributor (Power BI)
 
-**Project focus:** data cleaning, star schema and DAX time intelligence, margin analysis by category and branch, customer concentration risk (Top 10 = 57% of revenue)
+**Project focus:** Data cleaning, star schema and DAX time intelligence, margin analysis by category and branch, customer concentration risk (Top 10 = 57% of revenue)
 
 > **Data notice:** All data in this project is synthetic. It imitates a sales export from the ERP system of a building and garden wholesaler (invoices, corrections and typical data quality issues) and was created for portfolio purposes only.
 
