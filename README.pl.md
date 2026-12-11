@@ -132,13 +132,14 @@ Correction Share % = DIVIDE([Correction Value], CALCULATE([Revenue], Sales[Docum
 
 ## Wnioski analityczne
 
-1. **Wyraźny wzrost w 2026 roku:** przychód od stycznia do listopada 2026 był o **30,8% wyższy** niż w tym samym okresie 2025 roku. Różnica rośnie od maja, a największa jest w sierpniu.
+1. **Wyraźny wzrost w 2026 roku:** przychód od stycznia do listopada 2026 był o 30,8% wyższy niż w tym samym okresie 2025 roku. Różnica rośnie od maja, a największa jest w sierpniu.
 2. **Wyraźna sezonowość:** sprzedaż jest najwyższa od kwietnia do sierpnia, głównie dzięki produktom ogrodowym, a najniższa zimą.
-3. **Oddziały:** najwyższy przychód generuje Kraków (1,01 mln zł), a najniższy Wrocław (0,42 mln zł), czyli mniej niż połowę wyniku Krakowa.
-4. **Koncentracja klientów:** 10 największych klientów generuje **57%** przychodu i ma nieco wyższą marżę (37,1%) niż średnia (36,7%).
-5. **Produkty:** najmocniejszą kategorią jest Garden, która łączy najwyższy przychód z najwyższą marżą (41%). Produkty elektryczne dają wysoki przychód przy marży poniżej średniej (31%), a sprzęt BHP ma najniższą marżę (30%).
-6. **Korekty są marginalne:** zwroty stanowią ok. **0,3%** sprzedaży i nie wpływają istotnie na wyniki.
-
+3. **Oddziały:** najwyższy przychód generuje Kraków (1,01 mln zł), a najniższy Wrocław (0,42 mln zł). Wrocław obsługuje tylko 2 klientów, ale przychód na klienta (212 tys. zł) jest tam wyższy niż średnia firmy. Niższy wynik wynika więc z małej liczby klientów, a nie ze słabszych klientów, co wskazuje na potencjał wzrostu.
+4. **Koncentracja klientów:** 10 największych klientów generuje 57% przychodu i ma nieco wyższą marżę (37,1%) niż średnia (36,7%).
+5.** Produkty:** najmocniejszą kategorią jest Garden, która łączy najwyższy przychód z najwyższą marżą (41%). Produkty elektryczne dają wysoki przychód przy marży poniżej średniej (31%), a sprzęt BHP ma najniższą marżę (30%).
+6. **Rabaty są pod kontrolą:** średni rabat we wszystkich oddziałach i segmentach wynosi 4–6%, a marża utrzymuje się na stabilnym poziomie 36–37%. Najwyższy rabat ma Gdańsk (6,1%), co warto obserwować.
+7. **Korekty są marginalne:** zwroty stanowią ok. 0,3% sprzedaży i nie wpływają istotnie na wyniki.
+   
 <br>
 
 ## Struktura repozytorium
