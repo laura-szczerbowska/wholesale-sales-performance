@@ -28,8 +28,9 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 
 ### Strona 1 – Sales & Customers Overview
 
-<!-- Zrzut ekranu: Sales & Customers Overview -->
-![Sales & Customers Overview](images/overview.png)
+
+<img width="1557" height="875" alt="dashboard" src="https://github.com/user-attachments/assets/c4a34464-e169-464a-b254-61a05a2c6825" />
+
 
 - **Karty KPI:** liczba faktur, przychód, marża %, udział Top 10 klientów % i zmiana r/r %.
 - **Revenue & Margin by Branch:** wykres słupkowy porównujący pięć oddziałów.
@@ -40,8 +41,9 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 
 ### Strona 2 – Products & Categories
 
-<!-- Zrzut ekranu: Products & Categories -->
-![Products & Categories](images/products.png)
+
+<img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/0039a1a6-d936-4bec-bc98-63fc258247cc" />
+
 
 - **Karty KPI:** marża %, średnia wartość faktury i średnia wartość korekty.
 - **Revenue vs. Margin % by Product:** wykres punktowy z liniami średnich dzielącymi produkty na cztery ćwiartki, kolory według kategorii.
@@ -50,15 +52,16 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 - **Top 10 Product Performance:** tabela z kategorią, marżą, marżą % i przychodem.
 - **Fragmentator:** produkt.
 
-<!-- Zrzut ekranu: etykietka -->
-![Etykietka produktu](images/tooltip.png)
+
+<img width="497" height="371" alt="tooltip" src="https://github.com/user-attachments/assets/51632ea8-309a-45e8-8cd4-2975840f337d" />
+
 
 <br>
 
 ## Przepływ danych
 
 ```text
-1. Dane źródłowe (data/Dane_sprzedaz_hurtownia.xlsx)
+1. Dane źródłowe (data/wholesale_sales_data.xlsx)
    ├── Sprzedaż: ok. 4 100 pozycji faktur (styczeń 2025 – listopad 2026), w tym 25 korekt (KOR)
    ├── Produkty: 20 produktów, cena katalogowa i koszt zakupu
    ├── Klienci: 20 klientów z segmentem i oddziałem
@@ -133,7 +136,7 @@ Correction Value = ABS(CALCULATE([Revenue], Sales[Document Type] = "KOR"))
 ```text
 wholesale-sales-performance/
 ├── data/
-│   └── Dane_sprzedaz_hurtownia.xlsx     # Syntetyczny eksport sprzedaży w stylu ERP
+│   └── wholesale_sales_data.xlsx     # Syntetyczny eksport sprzedaży w stylu ERP
 ├── images/                              # Zrzuty ekranu dashboardu
 ├── sales_customer_dashboard.pbix        # Raport Power BI
 ├── README.md                            # Dokumentacja po angielsku
@@ -154,7 +157,7 @@ Uruchomienie raportu Power BI
 ```
 Otwórz plik sales_customer_dashboard.pbix w programie Power BI Desktop.
 Model danych jest osadzony w pliku, więc raport działa od razu (fragmentatory, filtrowanie krzyżowe, etykietki).
-Aby odświeżyć dane, wskaż w Power Query plik data/Dane_sprzedaz_hurtownia.xlsx.
+Aby odświeżyć dane, wskaż w Power Query plik data/wholesale_sales_data.xlsx.
 ```
 
 <br>
