@@ -2,7 +2,7 @@
   <a href="./README.md">English</a> | <strong>Polski</strong>
 </div>
 
-# Dashboard sprzedaży i klientów – hurtownia (Power BI)
+# Dashboard sprzedaży i klientów - hurtownia (Power BI)
 
 **Najważniejsze w projekcie:** czyszczenie danych, model gwiazdy i funkcje czasowe DAX, analiza marży według kategorii i oddziałów, ryzyko koncentracji klientów (Top 10 = 57% przychodu).
 
