@@ -130,12 +130,13 @@ Correction Share % = DIVIDE([Correction Value], CALCULATE([Revenue], Sales[Docum
 
 ## Analytical Insights
 
-1. **Strong growth in 2026:** Revenue from January to November 2026 was **30.8% higher** than in the same period of 2025. The gap widens from May onwards, with the biggest difference in August.
+1. **Strong growth in 2026:** Revenue from January to November 2026 was 30.8% higher than in the same period of 2025. The gap widens from May onwards, with the biggest difference in August.
 2. **Clear seasonality:** Sales peak between April and August, driven by garden products, and are lowest in winter.
-3. **Branch performance:** Kraków generates the highest revenue (1.01M PLN), while Wrocław generates the lowest (0.42M PLN), less than half of Kraków.
-4. **Customer concentration:** The 10 largest customers generate **57%** of revenue and have a slightly higher margin (37.1%) than the average (36.7%).
+3. **Branch performance:** Kraków generates the highest revenue (1.01M PLN), while Wrocław generates the lowest (0.42M PLN). Wrocław serves only 2 customers, but revenue per customer there (212k PLN) is above the company average, so its lower result reflects a small customer base rather than weaker customers, which points to growth potential.
+4. **Customer concentration:** The 10 largest customers generate 57% of revenue and have a slightly higher margin (37.1%) than the average (36.7%).
 5. **Products:** Garden is the strongest category, combining the highest revenue with the highest margin (41%). Electrical products bring high revenue at a below-average margin (31%), and safety equipment has the lowest margin (30%).
-6. **Corrections are marginal:** Returns account for about **0.3%** of sales and do not materially affect the results.
+6. **Discounts are under control:** The average discount is 4–6% across all branches and segments, and margin stays stable at 36–37%. The highest discount is in Gdańsk (6.1%), which is worth monitoring.
+7. **Corrections are marginal:** Returns account for about 0.3% of sales and do not materially affect the results.
 
 <br>
 
