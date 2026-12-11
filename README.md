@@ -28,8 +28,8 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 
 ### Page 1 – Sales & Customers Overview
 
-<!-- Screenshot: Sales & Customers Overview -->
-![Sales & Customers Overview](images/overview.png)
+<img width="1557" height="875" alt="dashboard" src="https://github.com/user-attachments/assets/3618c853-24a2-48e5-8b14-1648caf51292" />
+
 
 - **KPI Cards:** Invoice Count, Revenue, Margin %, Top 10 Share % and YoY Change %.
 - **Revenue & Margin by Branch:** Bar chart comparing the five branches.
@@ -40,8 +40,8 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 
 ### Page 2 – Products & Categories
 
-<!-- Screenshot: Products & Categories -->
-![Products & Categories](images/products.png)
+<img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/6867f598-bf2f-4ff9-9235-8f5b8cb78f3c" />
+
 
 - **KPI Cards:** Margin %, Avg Invoice Value and Avg Correction Value.
 - **Revenue vs. Margin % by Product:** Scatter chart with average lines splitting products into four quadrants, colored by category.
@@ -50,15 +50,16 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 - **Top 10 Product Performance:** Table with category, margin, margin % and revenue.
 - **Slicer:** Product.
 
-<!-- Screenshot: tooltip -->
-![Product tooltip](images/tooltip.png)
+
+<img width="497" height="371" alt="tooltip" src="https://github.com/user-attachments/assets/e10b5eb6-0119-4dba-b43b-4c4082db9504" />
+
 
 <br>
 
 ## Data Pipeline
 
 ```text
-1. Source data (data/Dane_sprzedaz_hurtownia.xlsx)
+1. Source data (data/wholesale_sales_data.xlsx)
    ├── Sales: ~4,100 invoice lines (Jan 2025 – Nov 2026), incl. 25 corrections (KOR)
    ├── Products: 20 products, list price and unit cost
    ├── Customers: 20 customers with segment and branch
@@ -133,7 +134,7 @@ Correction Value = ABS(CALCULATE([Revenue], Sales[Document Type] = "KOR"))
 ```text
 wholesale-sales-performance/
 ├── data/
-│   └── Dane_sprzedaz_hurtownia.xlsx     # Synthetic ERP-style sales export
+│   └── wholesale_sales_data.xlsx     # Synthetic ERP-style sales export
 ├── images/                              # Dashboard screenshots
 ├── sales_customer_dashboard.pbix        # Power BI report
 ├── README.md                            # English documentation
@@ -154,7 +155,7 @@ Open the Power BI report
 ```
 Open sales_customer_dashboard.pbix in Power BI Desktop.
 The data model is embedded, so the report works immediately (slicers, cross-filtering, tooltips).
-To reload the data, point the Power Query source to data/Dane_sprzedaz_hurtownia.xlsx.
+To reload the data, point the Power Query source to data/wholesale_sales_data.xlsx.
 ```
 
 <br>
