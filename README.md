@@ -2,6 +2,8 @@
   <strong>English</strong> | <a href="./README.pl.md">Polski</a>
 </div>
 
+**Najważniejsze w projekcie:** czyszczenie danych w Power Query, model gwiazdy i funkcje czasowe DAX, analiza marży według kategorii i oddziałów, ryzyko koncentracji klientów (Top 10 = 57% przychodu)
+
 # Sales & Customer Performance Dashboard – Wholesale Distributor (Power BI)
 
 > **Data notice:** All data in this project is synthetic. It imitates a sales export from the ERP system of a building and garden wholesaler (invoices, corrections and typical data quality issues) and was created for portfolio purposes only.
