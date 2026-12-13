@@ -28,7 +28,7 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 
 ## Dashboard Power BI
 
-### Strona 1 – Sales & Customers Overview
+### Strona 1 - Sales & Customers Overview
 
 
 <img width="1372" height="775" alt="dashboard" src="https://github.com/user-attachments/assets/4000ff5f-e609-4489-9b37-8432a900055e" />
@@ -44,7 +44,7 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 - **Top 10 Customers by Revenue:** tabela z przychodem, marżą, marżą %, średnim rabatem i segmentem.
 - **Fragmentatory:** rok i oddział.
 
-### Strona 2 – Products & Categories
+### Strona 2 - Products & Categories
 
 
 <img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/a37501f2-dfae-453c-86c0-b56c6483e926" />
