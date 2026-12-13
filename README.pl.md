@@ -34,6 +34,14 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 <img width="1372" height="775" alt="dashboard" src="https://github.com/user-attachments/assets/4000ff5f-e609-4489-9b37-8432a900055e" />
 
 
+<br>
+
+
+<img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/114623e1-606f-4724-b87d-6ff40c374f7d" />
+
+
+<br>
+
 
 - **Karty KPI:** liczba faktur, przychód, marża %, udział Top 10 klientów % i zmiana r/r %.
 - **Revenue & Margin by Branch:** wykres słupkowy porównujący pięć oddziałów.
@@ -45,7 +53,10 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 ### Strona 2 – Products & Categories
 
 
-<img width="1376" height="772" alt="dashboard1" src="https://github.com/user-attachments/assets/fcd2917d-0ff7-4f7b-a7a0-e022641ea368" />
+<img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/a37501f2-dfae-453c-86c0-b56c6483e926" />
+
+
+<br>
 
 
 
@@ -57,7 +68,11 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 - **Fragmentator:** produkt.
 
 
-<img width="1372" height="771" alt="tooltip" src="https://github.com/user-attachments/assets/a4c81762-32ee-4995-a7ac-813d86ec3548" />
+<br>
+
+
+<img width="1560" height="872" alt="tooltip" src="https://github.com/user-attachments/assets/1f7cc764-cc02-44f1-813b-a29c799571de" />
+
 
 
 
