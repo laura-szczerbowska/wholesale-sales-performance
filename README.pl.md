@@ -37,12 +37,6 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 <br>
 
 
-<img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/114623e1-606f-4724-b87d-6ff40c374f7d" />
-
-
-<br>
-
-
 - **Karty KPI:** liczba faktur, przychód, marża %, udział Top 10 klientów % i zmiana r/r %.
 - **Revenue & Margin by Branch:** wykres słupkowy porównujący pięć oddziałów.
 - **Revenue by Customer Segment:** wykres pierścieniowy z udziałem segmentów w przychodzie.
@@ -66,14 +60,10 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 - **Avg Invoice Value by Customer Segment:** wykres słupkowy.
 - **Top 10 Product Performance:** tabela z kategorią, marżą, marżą % i przychodem.
 - **Fragmentator:** produkt.
-
-
 <br>
 
 
 <img width="1560" height="872" alt="tooltip" src="https://github.com/user-attachments/assets/1f7cc764-cc02-44f1-813b-a29c799571de" />
-
-
 
 
 <br>
