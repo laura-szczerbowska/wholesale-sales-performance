@@ -49,7 +49,6 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 
 <img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/f052c091-b6c4-4310-b684-426363428122" />
 
-<br>
 
 - **KPI Cards:** Margin %, Avg Invoice Value and Avg Correction Value.
 - **Revenue vs. Margin % by Product:** Scatter chart with average lines splitting products into four quadrants, colored by category.
