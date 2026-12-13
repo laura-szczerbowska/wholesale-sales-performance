@@ -31,7 +31,8 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 ### Strona 1 – Sales & Customers Overview
 
 
-<img width="1557" height="875" alt="dashboard" src="https://github.com/user-attachments/assets/c4a34464-e169-464a-b254-61a05a2c6825" />
+<img width="1372" height="775" alt="dashboard" src="https://github.com/user-attachments/assets/4000ff5f-e609-4489-9b37-8432a900055e" />
+
 
 
 - **Karty KPI:** liczba faktur, przychód, marża %, udział Top 10 klientów % i zmiana r/r %.
@@ -44,7 +45,8 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 ### Strona 2 – Products & Categories
 
 
-<img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/0039a1a6-d936-4bec-bc98-63fc258247cc" />
+<img width="1376" height="772" alt="dashboard1" src="https://github.com/user-attachments/assets/fcd2917d-0ff7-4f7b-a7a0-e022641ea368" />
+
 
 
 - **Karty KPI:** marża %, średnia wartość faktury i średnia wartość korekty.
@@ -55,7 +57,8 @@ Zbudowanie kompletnego raportu Power BI na surowych danych w stylu ERP: oczyszcz
 - **Fragmentator:** produkt.
 
 
-<img width="497" height="371" alt="tooltip" src="https://github.com/user-attachments/assets/51632ea8-309a-45e8-8cd4-2975840f337d" />
+<img width="1372" height="771" alt="tooltip" src="https://github.com/user-attachments/assets/a4c81762-32ee-4995-a7ac-813d86ec3548" />
+
 
 
 <br>
