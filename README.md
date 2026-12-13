@@ -33,9 +33,7 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 
 <img width="1372" height="775" alt="dashboard" src="https://github.com/user-attachments/assets/5ca9f5d1-5ff0-4f5c-baab-5330d4c82781" />
 
-
 <br>
-
 
 - **KPI Cards:** Invoice Count, Revenue, Margin %, Top 10 Share % and YoY Change %.
 - **Revenue & Margin by Branch:** Bar chart comparing the five branches.
@@ -44,19 +42,14 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 - **Top 10 Customers by Revenue:** Table with revenue, margin, margin %, average discount and segment.
 - **Slicers:** Year and Branch.
 
-
 <br>
-
 
 ### Page 2 - Products & Categories
 
 
 <img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/f052c091-b6c4-4310-b684-426363428122" />
 
-
 <br>
-
-
 
 - **KPI Cards:** Margin %, Avg Invoice Value and Avg Correction Value.
 - **Revenue vs. Margin % by Product:** Scatter chart with average lines splitting products into four quadrants, colored by category.
@@ -65,15 +58,11 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 - **Top 10 Product Performance:** Table with category, margin, margin % and revenue.
 - **Slicer:** Product.
 
-
 <br>
-
 
 <img width="1560" height="872" alt="tooltip" src="https://github.com/user-attachments/assets/e696d813-526c-4031-884a-711315dbc589" />
 
-
 <br>
-
 
 ## Data Pipeline
 
