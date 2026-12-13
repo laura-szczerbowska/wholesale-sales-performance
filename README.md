@@ -30,7 +30,9 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 
 ### Page 1 – Sales & Customers Overview
 
-<img width="1557" height="875" alt="dashboard" src="https://github.com/user-attachments/assets/3618c853-24a2-48e5-8b14-1648caf51292" />
+
+<img width="1372" height="775" alt="dashboard" src="https://github.com/user-attachments/assets/5ca9f5d1-5ff0-4f5c-baab-5330d4c82781" />
+
 
 
 - **KPI Cards:** Invoice Count, Revenue, Margin %, Top 10 Share % and YoY Change %.
@@ -42,7 +44,9 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 
 ### Page 2 – Products & Categories
 
-<img width="1557" height="872" alt="dashboard1" src="https://github.com/user-attachments/assets/6867f598-bf2f-4ff9-9235-8f5b8cb78f3c" />
+
+<img width="1376" height="772" alt="dashboard1" src="https://github.com/user-attachments/assets/b35bf4f5-df93-4626-9462-ceff4ab67455" />
+
 
 
 - **KPI Cards:** Margin %, Avg Invoice Value and Avg Correction Value.
@@ -53,7 +57,9 @@ Build an end-to-end Power BI report on raw ERP-style data: clean the data in Pow
 - **Slicer:** Product.
 
 
-<img width="497" height="371" alt="tooltip" src="https://github.com/user-attachments/assets/e10b5eb6-0119-4dba-b43b-4c4082db9504" />
+<img width="1372" height="771" alt="tooltip" src="https://github.com/user-attachments/assets/ab607f17-36b8-45b7-907b-c57ac65a70a0" />
+
+
 
 
 <br>
